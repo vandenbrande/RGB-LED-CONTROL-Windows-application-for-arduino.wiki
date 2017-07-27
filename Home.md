@@ -29,11 +29,11 @@
 
   `{`
 
-    `analogWrite(RED_LED_PIN, Serial.read());`
+    analogWrite(RED_LED_PIN, Serial.read());
 
-    `analogWrite(GREEN_LED_PIN, Serial.read());`
+    analogWrite(GREEN_LED_PIN, Serial.read());
 
-    `analogWrite(BLUE_LED_PIN, Serial.read());`
+    analogWrite(BLUE_LED_PIN, Serial.read());
 
    
    
