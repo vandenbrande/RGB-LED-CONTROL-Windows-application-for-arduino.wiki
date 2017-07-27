@@ -41,7 +41,7 @@
 
 `}`
 
-Arduino Schematic:
+### Arduino Schematic:
 ![Schematic](https://cdn.instructables.com/F8E/GEU2/J5IG3709/F8EGEU2J5IG3709.MEDIUM.jpg)
 
 ## C# Source
