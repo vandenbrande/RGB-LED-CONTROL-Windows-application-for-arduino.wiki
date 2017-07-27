@@ -1,1 +1,1 @@
-BlueCore Tech
+BlueCore Tech, Arduinosensors.nl, Danny van den Brande
