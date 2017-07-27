@@ -5,7 +5,7 @@
 
 **Hello world!** Today i made a c# Application with visual studio to control RGB Leds/Led strips. The Arduino code is very simple.
 
-![C# App rgb led control](http://imgur.com/a/wnIXS)
+![C# App rgb led control](http://i.imgur.com/Xcrvu9d.png)
 
 ## Arduino code
 
@@ -41,12 +41,13 @@
 
 `}`
 
-## C# Source
-The source is open to modify and included in this description.
+Arduino Schematic:
+![Schematic](https://cdn.instructables.com/F8E/GEU2/J5IG3709/F8EGEU2J5IG3709.MEDIUM.jpg)
 
+## C# Source
 In the C# Code you can use 2 options to send a color to the arduino from each button, examples are below.
 
-1: Using RGB Values
+**1: Using RGB Values**
 
 First open the Project file in Visual Studio.
 Open the code Form1.cs
@@ -65,7 +66,7 @@ Next place _this.SetColor(RedColor1);_ at a (NEW) button like the example below.
 
 =====================================
 
-2: Using color names (These are Web Colors)
+**2: Using color names** (These are Web Colors)
 
 Simply place the following at a button and choose a color: _SetColor(Color.Red);_
 
