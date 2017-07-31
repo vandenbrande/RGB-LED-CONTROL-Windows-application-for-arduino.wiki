@@ -50,8 +50,8 @@ In the C# Code you can use 2 options to send a color to the arduino from each bu
 **1: Using RGB Values**
 
 First open the Project file in Visual Studio.
-Open the code Form1.cs
-go to: public partial class Form1 : Form change and add new values and names like below:
+Open the code _Form1.cs_
+go to: _public partial class Form1 : Form_ change and add new values and names like below:
 _private Color RedColor1 = Color.FromArgb(255, 0, 0);_
 
 Next place _this.SetColor(RedColor1);_ at a (NEW) button like the example below.
